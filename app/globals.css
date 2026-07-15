@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+
+  --color-background: #FDFBF7;
+  --color-surface: rgba(255, 255, 255, 0.7);
+  --color-surface-solid: #FFFFFF;
+  --color-surface-muted: rgba(245, 242, 235, 0.6);
+  --color-primary: #1A1A1A;
+  --color-muted: #737373;
+  --color-border: rgba(229, 226, 218, 0.5);
+  --color-accent: #C2D1B2;
+  --color-accent-dark: #8A9A7A;
+  --color-error: #D98C82;
+
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-3xl: 3rem;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  /* Optional: a subtle noise texture or gradient could be added via a fixed background element */
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
